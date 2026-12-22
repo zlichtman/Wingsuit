@@ -1,0 +1,9 @@
+Optional Supertonic 3 voice pack
+
+Supertonic 3 by Supertone. Core ML conversion by Fluid Inference.
+https://huggingface.co/Supertone/supertonic-3
+https://huggingface.co/FluidInference/supertonic-3-coreml
+
+Wingsuit offers these model weights separately through Voice settings.
+Review the OpenRAIL-M license and use restrictions before downloading.
+https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE
