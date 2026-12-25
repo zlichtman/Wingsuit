@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="320" viewBox="0 0 1024 426" role="img" aria-labelledby="title desc">
+<title id="title">How Wingsuit handles a request</title>
+<desc id="desc">A spoken or typed request and a screen observation guide the main model or optional Fast model. Wingsuit checks each action, acts, then looks again. Press Escape twice to stop.</desc>
+<defs>
+  <marker id="tip" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#6675c2"/></marker>
+  <style>
+    text {font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill:#172354}
+    .k {font-weight:700;font-size:14px;letter-spacing:1.4px;fill:#526298}
+    .h {font-size:20px;font-weight:650}
+    .s {font-size:16px;fill:#495881}
+    .flow {fill:none;stroke:#6675c2;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round;marker-end:url(#tip)}
+    .box {fill:white;stroke:#c8d2f5;stroke-width:1.5}
+  </style>
+</defs>
+<rect width="1024" height="426" rx="24" fill="#f1f4ff"/>
+<g class="k"><text class="k" x="32" y="40">YOUR REQUEST</text><text class="k" x="324" y="40">HOW IT RUNS</text><text class="k" x="736" y="40">ON YOUR MAC</text></g>
+<g class="flow">
+  <path d="M249 201 H314"/>
+  <path d="M656 201 H726"/>
+  <path d="M864 282 V379 Q864 386 856 386 H505 Q490 386 490 372 V346" stroke-dasharray="6 6"/>
+</g>
+<rect x="32" y="143" width="217" height="116" rx="18" fill="#2439dc"/>
+<text class="h" x="53" y="178" style="fill:white">Speak or type</text>
+<text class="s" x="53" y="207" style="fill:#f0f4ff">Speech becomes</text>
+<text class="s" x="53" y="229" style="fill:#f0f4ff">text on your Mac.</text>
+<rect class="box" x="324" y="65" width="332" height="272" rx="18"/>
+<text class="h" x="346" y="104">Observe the screen</text>
+<text class="s" x="346" y="131">Read visible controls and locations.</text>
+<path d="M346 153 H634" stroke="#dce2fa"/>
+<text class="h" x="346" y="189">Main model</text>
+<text class="s" x="346" y="215">Plans the task and writes replies.</text>
+<text class="h" x="346" y="266">Fast model · optional</text>
+<text class="s" x="346" y="292">Suggests one navigation step.</text>
+<rect class="box" x="736" y="120" width="256" height="162" rx="18"/>
+<text class="h" x="756" y="158">Directly or by cursor</text>
+<text class="s" x="756" y="190">Check the target.</text>
+<text class="s" x="756" y="214">Ask when needed.</text>
+<text class="s" x="756" y="238">Press, scroll or type.</text>
+<text class="s" x="556" y="374">Verify with a fresh view</text>
+<rect x="32" y="369" width="210" height="32" rx="16" fill="#dfe6ff"/>
+<text x="137" y="390" font-size="15" font-weight="600" text-anchor="middle" style="fill:#283cb5">Press Esc twice to stop</text>
+</svg>

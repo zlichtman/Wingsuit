@@ -1,0 +1,45 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager (builds go to ~/Library/Developer/Wingsuit, never here)
+.build/
+.swiftpm/
+
+# Release packages, and anything secret, never go in git
+Releases/
+*.dmg
+*.zip
+*.p12
+*.cer
+*.provisionprofile
+.env
+.env.*
+
+# Agent worktrees and local tool state
+.claude/
+
+# Build output of any working copy (swift build --scratch-path .build-<name>)
+/.build-*/
+
+# Local signing material, credentials, recordings and chat traces
+*.p8
+*.pem
+*.key
+*.mobileprovision
+*.xcarchive
+*.dSYM
+*.keychain-db
+*.app/
+*.entitlements.local
+.netrc
+History.md
+steps.jsonl
+Tasks.json
+Memory.txt
+TaskReplays/
+*.log
+*.xcuserstate
+xcuserdata/
+
+# Private working notes: kept with the project on this Mac, never in git
+/Notes/

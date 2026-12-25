@@ -1,0 +1,15 @@
+Optional Pocket TTS English voice pack
+
+Pocket TTS by Kyutai. Core ML conversion by Fluid Inference.
+https://github.com/kyutai-labs/pocket-tts
+https://huggingface.co/FluidInference/pocket-tts-coreml
+https://huggingface.co/kyutai/tts-voices
+
+The Core ML pack is available under Creative Commons Attribution 4.0.
+Wingsuit loads the downloaded model and presets without modifying them.
+https://creativecommons.org/licenses/by/4.0/
+
+Voice credits
+Alba — Alba MacKenna, Casual, CC BY 4.0
+Javert — Butter, voice donation, CC0
+https://creativecommons.org/publicdomain/zero/1.0/
