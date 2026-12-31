@@ -1,0 +1,69 @@
+{
+  "originHash" : "50019fde641727b48c38a83f09a4b44ccf7500c906889e12071e40feb3952b08",
+  "pins" : [
+    {
+      "identity" : "cbor",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/edgeengineer/cbor.git",
+      "state" : {
+        "revision" : "a64323cc11eb8b4d7005dfd2feadacfd5f59f547",
+        "version" : "0.0.6"
+      }
+    },
+    {
+      "identity" : "fluidaudio",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/FluidInference/FluidAudio.git",
+      "state" : {
+        "revision" : "a4a2679591e9c9c2fa73c417f60c5cdc1930bdfb",
+        "version" : "0.18.7"
+      }
+    },
+    {
+      "identity" : "kokoro-coreml",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Jud/kokoro-coreml.git",
+      "state" : {
+        "revision" : "6bfc02afb237a311caee927482e58c028edb6acb",
+        "version" : "0.11.2"
+      }
+    },
+    {
+      "identity" : "sparkle",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sparkle-project/Sparkle.git",
+      "state" : {
+        "revision" : "ab7d71291238df6e0492143b120c9b696a35f603",
+        "version" : "2.10.1"
+      }
+    },
+    {
+      "identity" : "swift-argument-parser",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-argument-parser.git",
+      "state" : {
+        "revision" : "6a52f3251125d74daf04fcbd5e6f08a75d074382",
+        "version" : "1.8.2"
+      }
+    },
+    {
+      "identity" : "swift-bart-g2p",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Jud/swift-bart-g2p.git",
+      "state" : {
+        "revision" : "1ed781e05fba7b4042212aecb6124a3aab83ce45",
+        "version" : "0.4.0"
+      }
+    },
+    {
+      "identity" : "transcribekit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/zlichtman/TranscribeKit",
+      "state" : {
+        "revision" : "28b0adfe742e20bf2a70a4da45d6ad4e12c9e952",
+        "version" : "0.6.0"
+      }
+    }
+  ],
+  "version" : 3
+}

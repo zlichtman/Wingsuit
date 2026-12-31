@@ -1,0 +1,24 @@
+{
+  "left": {
+    "file": "wing-left.png",
+    "width": 620,
+    "height": 681,
+    "rootX": 616,
+    "rootY": 497
+  },
+  "right": {
+    "file": "wing-right.png",
+    "width": 619,
+    "height": 681,
+    "rootX": 4,
+    "rootY": 499
+  },
+  "naturalGap": 6,
+  "icon": {
+    "centerX": 0.00044,
+    "centerY": -0.07423,
+    "wingHeight": 0.39361,
+    "rootGap": 0.00817,
+    "squircle": 0.80469
+  }
+}
